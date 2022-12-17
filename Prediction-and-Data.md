@@ -5,7 +5,7 @@ The original use case for this dataset was to build a model that would be accura
 
 # Data
 
-The data I used for this project mostly comes from the baseball database that Dr. Julien Pierret provided to the class. Specifically, I used the following tables:  
+The data I used for this project mostly comes from the baseball database that Dr. Julien Pierret provided to the class. The database contains data from every game played between 2007 and late June 2012, including Spring Training and postseason games. For my project, I used the following tables:  
 * pitcher_counts
 * team_batting_counts
 * game
