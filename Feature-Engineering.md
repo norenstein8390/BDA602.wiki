@@ -96,9 +96,62 @@ RF VarImp: 0.010091
 MWR Unweighted: 0.000646   
 MWR Weighted: 0.000458
 
-Most correlated with home batters OPS (.994432)
+Most correlated with home batters OPS (Pearson's r: 0.994432)
 <img width="1341" alt="Screen Shot 2022-12-17 at 2 19 19 PM" src="https://user-images.githubusercontent.com/89600324/208267955-7a0f44de-1d82-4c73-9360-655bf0e79c48.png">
 
 Best brute force combination with home bullpen BB (MWR Unweighted: 0.024449, MWR Weighted: 0.003099)
 <img width="1415" alt="Screen Shot 2022-12-17 at 2 22 48 PM" src="https://user-images.githubusercontent.com/89600324/208268027-e073da42-7e3e-42a1-b81e-5e4e8adbe0b2.png">
 
+### FIP (Away Starting Pitchers)
+<img width="1401" alt="Screen Shot 2022-12-17 at 2 24 43 PM" src="https://user-images.githubusercontent.com/89600324/208268070-8a7758ca-dcc0-4ea1-b125-f182bd532a41.png">
+<img width="1405" alt="Screen Shot 2022-12-17 at 2 24 55 PM" src="https://user-images.githubusercontent.com/89600324/208268075-59af6e05-4807-4a7e-91a6-957e685a1529.png">
+<img width="1351" alt="Screen Shot 2022-12-17 at 2 25 10 PM" src="https://user-images.githubusercontent.com/89600324/208268084-6cce30e1-1bf4-420a-992f-eb8b5f139488.png">
+<img width="1406" alt="Screen Shot 2022-12-17 at 2 25 22 PM" src="https://user-images.githubusercontent.com/89600324/208268093-0d546c64-3fe3-4bbd-890c-47573e8b4a85.png">
+
+t-score: 3.566971
+p-value: 0.000361  
+RF VarImp: 0.011381  
+MWR Unweighted: 0.000759   
+MWR Weighted: 0.000449
+
+Most correlated with away starting pitchers WHIP (Pearson's r: 0.533476)
+<img width="1347" alt="Screen Shot 2022-12-17 at 2 29 56 PM" src="https://user-images.githubusercontent.com/89600324/208268233-f3c88500-5a53-4f0b-b688-cc9fd9a7dfe1.png">
+
+Best brute force combination with home bullpen BB (MWR Unweighted: 0.019753, MWR Weighted: 0.002423)
+<img width="1409" alt="Screen Shot 2022-12-17 at 2 32 45 PM" src="https://user-images.githubusercontent.com/89600324/208268311-6425f67c-320e-417b-92c1-a33dda55b359.png">
+
+### FIP (Differenced Bullpen)
+<img width="1400" alt="Screen Shot 2022-12-17 at 2 35 05 PM" src="https://user-images.githubusercontent.com/89600324/208268369-1111396d-6a94-413f-9301-bbfdd737c7dd.png">
+<img width="1408" alt="Screen Shot 2022-12-17 at 2 35 33 PM" src="https://user-images.githubusercontent.com/89600324/208268378-42262eb0-af0c-4824-8a4b-fbd69c9194a3.png">
+<img width="1347" alt="Screen Shot 2022-12-17 at 2 35 51 PM" src="https://user-images.githubusercontent.com/89600324/208268393-09438bb9-bf78-4725-9c63-253b8186ad8e.png">
+<img width="1405" alt="Screen Shot 2022-12-17 at 2 36 06 PM" src="https://user-images.githubusercontent.com/89600324/208268406-597e108e-821b-4f19-8271-8726bc460f0d.png">
+
+t-score: -1.695666  
+p-value: 0.089949  
+RF VarImp: 0.011244   
+MWR Unweighted: 0.000301   
+MWR Weighted: 0.000213  
+
+Most correlated with differenced runs allowed (Pearson's r: 0.573285)
+<img width="1354" alt="Screen Shot 2022-12-17 at 2 38 29 PM" src="https://user-images.githubusercontent.com/89600324/208268455-8b8272f0-e6eb-4aca-b5c6-771a3e432594.png">
+
+Best brute force combination with home bullpen IP (MWR Unweighted: 0.021947, MWR Weighted: 0.002407)
+<img width="1409" alt="Screen Shot 2022-12-17 at 2 40 00 PM" src="https://user-images.githubusercontent.com/89600324/208268502-8e1b57c9-50ad-431e-b375-8477320ed964.png">
+
+### RDIFF (Differenced)
+<img width="1421" alt="Screen Shot 2022-12-17 at 2 41 19 PM" src="https://user-images.githubusercontent.com/89600324/208268524-789d714b-6ef8-46c2-b80f-5d3bd0521b9e.png">
+<img width="1412" alt="Screen Shot 2022-12-17 at 2 41 32 PM" src="https://user-images.githubusercontent.com/89600324/208268534-0e9c1698-279b-4a53-ad7a-dfc14de615a0.png">
+<img width="1343" alt="Screen Shot 2022-12-17 at 2 41 47 PM" src="https://user-images.githubusercontent.com/89600324/208268550-c5a1f9bc-1172-4b91-8917-e6dee80b6c4d.png">
+<img width="1400" alt="Screen Shot 2022-12-17 at 2 42 00 PM" src="https://user-images.githubusercontent.com/89600324/208268557-0b95ac96-58da-4763-b1da-50bb6ce8a587.png">
+
+t-score: 9.239106  
+p-value: 0.000000  
+RF VarImp: 0.011907  
+MWR Unweighted: 0.002755   
+MWR Weighted: 0.001635  
+
+Most correlated with differenced batters runs allowed (Pearson's r: 0.646510)
+<img width="1356" alt="Screen Shot 2022-12-17 at 2 43 45 PM" src="https://user-images.githubusercontent.com/89600324/208268607-c3793741-182d-43d1-9b15-aa23abc4770d.png">
+
+Best brute force combination with home bullpen K (MWR Unweighted: 0.041329, MWR Weighted: 0.004611)
+<img width="1414" alt="Screen Shot 2022-12-17 at 2 44 38 PM" src="https://user-images.githubusercontent.com/89600324/208268634-9d809087-a0c0-47f4-9b13-8e49d6f4f5d7.png">
