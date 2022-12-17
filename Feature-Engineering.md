@@ -71,3 +71,13 @@ These values were obtained from FanGraphs: https://www.fangraphs.com/guts.aspx?t
 ### Run Differential
 Run differential (RDIFF) doesn't really fit into any of the other categories. Its calculation is simply runs scored minus runs allowed. I chose this as a feature because there has been discussion surrounding it for a while now among baseball fans. People can't seem to decide how insightful of a number it is, or if it's even insightful at all. Logically, it would make sense that teams that win a lot would have a highly positive RDIFF, since you have to outscore your opponent to win a game. However, RDIFF can be heavily influenced by outliers. You can win 5 games in a row by 1 run, but if you lose your next game by 10, all of a sudden your run differential over that time is negative. All that aside, I thought it would be fun to include to see if it really has any predictive value.  
 
+### Additional Notes
+I first had to decide on a time frame to use. I experimented with many options, including 7 days, 10 days, 30 days, 93 days, and the full year. I ended up using a 107 day rolling period. I arrived at 107 days by a miscalculation actually. According to Major League Baseball (MLB), the regular season typically consists of 187 days, typically 183 before 2018. My first mistake was using 187, instead of 183, since all of our data is before 2018. I calculated that a team plays a game approximately once every 1.15 days, and I wanted to try a half season of data. I multiplied 1.15 by 93 (half of 187), and got 107, even though 187 is already measured in days, and not games. Ultimately, using 107 days as my rolling time frame provided the best results consistently, better than 93 days even, so I decided to stick with it. 
+
+Next I decided to split the pitching features by starters and relievers. I originally used each game's collective pitching stats, but I found I could distinguish between starters and relievers and got better results doing it that way. 
+
+I generated features for both the home and away team, and then also included the differenced features as well. For example, I now had the home batting home runs, away batting home runs, and the difference between the two. Ultimately, I began with 93 total features:  
+* 11 batting, 9 starting pitchers, 9 relief pitchers, 2 miscellaneous (RDIFF and RA) - 21 total
+* split by home, away, and difference - 93 total
+
+
