@@ -80,4 +80,25 @@ I generated features for both the home and away team, and then also included the
 * 11 batting, 9 starting pitchers, 9 relief pitchers, 2 miscellaneous (RDIFF and RA) - 21 total
 * split by home, away, and difference - 93 total
 
+# Analyzing "My" Features
+
+The features that I am personally interested in are wOBA and FIP, since I had to add extra data to calculate them. I also want to see if these advanced metrics are any more predictive that other features. I am also interested in RDIFF, since I have had to endure baseball fans arguing about it online so many times before. I've selected the plots from the best versions of wOBA, FIP, and RDIFF (depending on p-value), but the other plots can be found in all_features_report.html if you run the provided code using Docker. Also, the values provided below for RF VarImp are when using all 93 features. 
+
+### wOBA (Home Batters)
+<img width="1395" alt="Screen Shot 2022-12-17 at 2 11 36 PM" src="https://user-images.githubusercontent.com/89600324/208267789-a0fc7965-b826-4aa5-b83e-f667973b58e7.png">
+<img width="1407" alt="Screen Shot 2022-12-17 at 2 11 53 PM" src="https://user-images.githubusercontent.com/89600324/208267796-1bc59a9d-86f7-4622-a5ca-3dd724fa45dd.png">
+<img width="1344" alt="Screen Shot 2022-12-17 at 2 12 10 PM" src="https://user-images.githubusercontent.com/89600324/208267804-92ac3cee-03ec-488a-9981-d688d904fd05.png">
+<img width="1398" alt="Screen Shot 2022-12-17 at 2 12 24 PM" src="https://user-images.githubusercontent.com/89600324/208267808-4c5267c3-be96-485c-9cc4-4770c09a0f35.png">
+
+t-score: 3.650643  
+p-value: 0.000262   
+RF VarImp: 0.010091   
+MWR Unweighted: 0.000646   
+MWR Weighted: 0.000458
+
+Most correlated with home batters OPS (.994432)
+<img width="1341" alt="Screen Shot 2022-12-17 at 2 19 19 PM" src="https://user-images.githubusercontent.com/89600324/208267955-7a0f44de-1d82-4c73-9360-655bf0e79c48.png">
+
+Best brute force combination with home bullpen BB (MWR Unweighted: 0.024449, MWR Weighted: 0.003099)
+<img width="1415" alt="Screen Shot 2022-12-17 at 2 22 48 PM" src="https://user-images.githubusercontent.com/89600324/208268027-e073da42-7e3e-42a1-b81e-5e4e8adbe0b2.png">
 
