@@ -50,4 +50,6 @@ From the team_batting_counts table, I used the following fields:
 From the game table, I used local_date. From the boxscore table, I used winner_home_or_away.
 
 # Data Conversions
-The baseball database was created in MariaDB using the provided baseball.sql file and loaded into Python using SQLAlchemy. Additional table creation and data organization will be discussed in the Feature Engineering section. Although I am aware of other students running into some mistakes in the data that had to be resolved in certain columns/tables, I didn't run into any issues with the tables and columns that I used.
+The baseball database was created in MariaDB using the provided baseball.sql file and loaded into Python using SQLAlchemy. Additional table creation and data organization will be discussed in the Feature Engineering section. 
+
+An issue I ran into regarding the data was an 'incomplete' picture from the innings data. While there is data pertaining to innings in the provided database, it isn't as precise as I would have liked. If a pitcher gets taken out of the game after getting through 2 outs in the 5th inning, you would say that he pitched "4 and 2/3 innings". From what I could tell, the baseball database did not account for partial innings. For this reason, I decided to calculate it myself using the number of outs played divided by 3. In this example, the pitcher would have played 14 outs, so 14 / 3 would equal 4 2/3 innings pitched.
