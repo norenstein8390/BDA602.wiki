@@ -27,10 +27,36 @@ Batting:
 * on-base percentage + slugging percentage (OPS) - OBP + SLG
 
 Pitching:
-* innings pitched (IP) (not really a "rate stat", but including here since I calculated it myself) - outs played / 3
 * walks and hits per inning pitched - (walks + hits) / innings pitched  
 * batting average against (BAA) - hits / at bats
 * strikeout-to-walk ratio (KBB) - strikeouts / walks
+* run average (RA) - runs allowed * 9 / innings pitched
 
-While there is data pertaining to 'innings' in the provided database, it isn't as precise as I would have liked. If a pitcher gets taken out of the game after getting through 2 outs in the 5th inning, you would say that he pitched "4 and 2/3 innings". From what I could tell, the baseball database did not account for partial innings. That's why I calculate it myself using the number of outs played divided by 3. In this example, the pitcher would have played 14 outs, so 14 / 3 would equal 4 2/3 innings pitched. 
+### Sabermetrics (or Advanced Stats)
+Sabermetrics is the study of baseball using statistics. Sabermetrics have really come to prominence in the 21st century and new, more complex statistics are used to evaluate players every year. Many of these metrics require data that go beyond the scope of the provided database, but I still wanted to try my hand at calculating an advanced stat for pitchers and an advanced stat for batters using data that I had to provide myself from a different source.
+
+#### Weighted On-Base Average
+Weighted On-Base Average (wOBA) measures how often a player gets on base while assigning a weight to each potential outcome. The idea is that some methods of getting on base are inherently more valuable than others. For example, drawing a walk and hitting a home run are both considered as "getting on base", but a home run is much more valuable to your team. For that reason, a home run will have a higher weight assigned to it than a walk. The formula is as follows:
+
+(wBB * UBB + wHBP * HBP + w1B * 1B + w2B * 2B + w3B * 3B + wHR * HR) / (AB + BB - IBB + SF + HBP)
+
+Where:
+* UBB - unintentional walks
+* HBP - hit by pitches
+* 1B - singles
+* 2B - doubles 
+* 3B - triples
+* HR - home runs
+* AB - at bats
+* BB - walks
+* IBB - intentional walks
+* SF - sacrifice flies  
+* anything with 'w' at the front is a weight. 
+
+The weights are calculated using the average run expectancy of each outcome, and they are adjusted every year. I won't get too deep into the concept of run expectancy, but it's essentially what I described with the above example. wOBA is often compared to OPS, since OPS is the "older" way of trying to measure how often a batter gets on base, combined with the value of each time they get on base. I wanted to see how different they really are and if wOBA could potentially be a more predictive factor than OPS.
+
+#### Fielding Independent Pitching 
+Fielding independent pitching (FIP) measures a pitcher's performance based on the outcomes a pitcher has the most control over: strikeouts (K), unintentional walks (UBB), hit by pitches (HBP), and home runs (HR). In baseball, there are any number of possible factors that could affect a ball that's put into play. These factors include things such as a batter's sprint speed, a fielder's defensive ability, where the ball is hit, and even the weather. FIP attempts to isolate a pitcher's individual performance by removing events that could be affected by these factors. The formula is as follows:
+
+(13 * HR + 3 * (BB + HBP) - 2 * K) / (IP)
 
