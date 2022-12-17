@@ -65,4 +65,5 @@ The FIP constant, like the weights used in wOBA, is adjusted every year. It is a
 #### final_constants Table
 I created a table to include the wOBA weights and the FIP constant for each year in our data. As I said, I wanted to include one batting sabermetric and one pitching sabermetric that would have been impossible to calculate using only the data provided in the baseball database. The final_constants table can be seen here: 
 <img width="726" alt="Screen Shot 2022-12-17 at 12 46 52 PM" src="https://user-images.githubusercontent.com/89600324/208265449-61e9b7bb-4395-4811-9273-e525c148f56b.png">
+
 These values were obtained from FanGraphs: https://www.fangraphs.com/guts.aspx?type=cn
