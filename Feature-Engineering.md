@@ -58,5 +58,10 @@ The weights are calculated using the average run expectancy of each outcome, and
 #### Fielding Independent Pitching 
 Fielding independent pitching (FIP) measures a pitcher's performance based on the outcomes a pitcher has the most control over: strikeouts (K), unintentional walks (UBB), hit by pitches (HBP), and home runs (HR). In baseball, there are any number of possible factors that could affect a ball that's put into play. These factors include things such as a batter's sprint speed, a fielder's defensive ability, where the ball is hit, and even the weather. FIP attempts to isolate a pitcher's individual performance by removing events that could be affected by these factors. The formula is as follows:
 
-(13 * HR + 3 * (BB + HBP) - 2 * K) / (IP)
+((13 * HR + 3 * (BB + HBP) - 2 * K) / IP) + FIP constant
 
+The FIP constant, like the weights used in wOBA, is adjusted every year. It is a factor of the league average of each of these outcomes for the given year, as well as the league earned run average (ERA). 
+
+#### final_constants Table
+I created a table to include the wOBA weights and the FIP constant for each year in our data. As I said, I wanted to include one batting sabermetric and one pitching sabermetric that would have been impossible to calculate using only the data provided in the baseball database. The final_constants table can be seen here: 
+<img width="726" alt="Screen Shot 2022-12-17 at 12 46 52 PM" src="https://user-images.githubusercontent.com/89600324/208265449-61e9b7bb-4395-4811-9273-e525c148f56b.png">
