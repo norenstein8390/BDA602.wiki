@@ -67,3 +67,7 @@ I created a table to include the wOBA weights and the FIP constant for each year
 <img width="726" alt="Screen Shot 2022-12-17 at 12 46 52 PM" src="https://user-images.githubusercontent.com/89600324/208265449-61e9b7bb-4395-4811-9273-e525c148f56b.png">
 
 These values were obtained from FanGraphs: https://www.fangraphs.com/guts.aspx?type=cn
+
+### Run Differential
+Run differential (RDIFF) doesn't really fit into any of the other categories. Its calculation is simply runs scored minus runs allowed. I chose this as a feature because there has been discussion surrounding it for a while now among baseball fans. People can't seem to decide how insightful of a number it is, or if it's even insightful at all. Logically, it would make sense that teams that win a lot would have a highly positive RDIFF, since you have to outscore your opponent to win a game. However, RDIFF can be heavily influenced by outliers. You can win 5 games in a row by 1 run, but if you lose your next game by 10, all of a sudden your run differential over that time is negative. All that aside, I thought it would be fun to include to see if it really has any predictive value.  
+
