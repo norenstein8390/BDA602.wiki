@@ -48,3 +48,6 @@ From the team_batting_counts table, I used the following fields:
 
 ### game and boxscore Tables
 From the game table, I used local_date. From the boxscore table, I used winner_home_or_away.
+
+# Data Conversions
+The baseball database was created in MariaDB using the provided baseball.sql file and loaded into Python using SQLAlchemy. Additional table creation and data organization will be discussed in the Feature Engineering section. Although I am aware of other students running into some mistakes in the data that had to be resolved in certain columns/tables, I didn't run into any issues with the tables and columns that I used.
